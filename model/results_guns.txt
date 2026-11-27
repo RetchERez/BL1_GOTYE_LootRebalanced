@@ -1,0 +1,15 @@
+Vanilla   lvl 5: W  85.0 G  14.8 B   0.1 P  0.00 O  0.00
+Vanilla   lvl10: W  83.4 G  16.5 B   0.1 P  0.00 O  0.00
+Vanilla   lvl25: W  75.2 G  24.5 B   0.3 P  0.00 O  0.00
+Vanilla   lvl40: W  80.4 G  19.5 B   0.2 P  0.00 O  0.00
+Vanilla   lvl50: W  76.9 G  22.9 B   0.2 P  0.00 O  0.00
+Moderate  lvl 5: W  66.6 G  32.0 B   1.4 P  0.04 O  0.00
+Moderate  lvl10: W  44.7 G  45.4 B   8.8 P  1.08 O  0.00
+Moderate  lvl25: W  32.3 G  49.8 B  14.5 P  2.61 O  0.83
+Moderate  lvl40: W  35.1 G  48.4 B  13.5 P  2.40 O  0.66
+Moderate  lvl50: W  33.5 G  49.4 B  14.0 P  2.50 O  0.57
+Extreme   lvl 5: W  54.1 G  42.3 B   3.5 P  0.18 O  0.00
+Extreme   lvl10: W  26.4 G  49.6 B  19.3 P  4.72 O  0.00
+Extreme   lvl25: W  15.6 G  45.7 B  26.9 P  9.94 O  1.86
+Extreme   lvl40: W  17.0 G  45.8 B  26.2 P  9.54 O  1.47
+Extreme   lvl50: W  16.2 G  46.1 B  26.7 P  9.77 O  1.27

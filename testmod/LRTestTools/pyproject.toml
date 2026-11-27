@@ -1,0 +1,12 @@
+[project]
+name = "LRTestTools"
+version = "1.0"
+authors = [{ name = "RetchERezzed" }]
+description = """Test only, not for release. Console: lrtest_fri 3 simulates a Find Rare Items class mod; lrtest_fri 0 undoes it."""
+
+[tool.sdkmod]
+name = "LR Test Tools"
+version = "1.0"
+mod_type = "Standard"
+supported_games = ["BL1E"]
+coop_support = "ClientSide"

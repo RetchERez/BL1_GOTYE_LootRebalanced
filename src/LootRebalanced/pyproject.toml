@@ -1,0 +1,19 @@
+[project]
+name = "LootRebalanced"
+version = "3.1"
+authors = [{ name = "RetchERezzed" }]
+description = """Better loot without the grind.
+
+Rare parts on guns and gear, Pearls and Eridian weapons you can actually find, better drops from bosses and badasses, fuller red chests and more creature drops. The early game still plays like vanilla.
+
+Choose Moderate or Extreme under Options. In co-op, only the host needs the mod.
+
+Console: lr_status, lr_stats"""
+
+[tool.sdkmod]
+name = "Loot Rebalanced"
+version = "3.1"
+mod_type = "Standard"
+supported_games = ["BL1E"]
+coop_support = "HostOnly"
+license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }

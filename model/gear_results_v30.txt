@@ -1,0 +1,386 @@
+party={'Roland': 1}  name parts ON  semantics ignore_none
+
+=== A_Pool_Gear (A_Pool_Gear)  AwesomeLevel 0 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+   type shares
+vanilla    10  40.02%  41.98%  18.00%   0.00%   0.00%   18.00%   0.00%   Pool_ComDecks=11.1% GrenadeMODs=44.4% Shield=44.4%
+vanilla    25  40.25%  36.54%  22.95%   0.26%   0.00%   23.20%   0.26%   Pool_ComDecks=11.1% GrenadeMODs=44.4% Shield=44.4%
+vanilla    40  40.25%  36.54%  22.95%   0.26%   0.00%   23.20%   0.26%   Pool_ComDecks=11.1% GrenadeMODs=44.4% Shield=44.4%
+vanilla    50  40.25%  36.54%  22.95%   0.26%   0.00%   23.20%   0.26%   Pool_ComDecks=11.1% GrenadeMODs=44.4% Shield=44.4%
+Moderate   10  22.62%  50.14%  26.53%   0.71%   0.00%   27.24%   0.71%   Pool_ComDecks=24.5% GrenadeMODs=37.7% Shield=37.7%
+Moderate   25  22.80%  41.98%  29.68%   5.54%   0.00%   35.21%   5.54%   Pool_ComDecks=24.5% GrenadeMODs=37.7% Shield=37.7%
+Moderate   40  22.80%  41.98%  29.68%   5.54%   0.00%   35.21%   5.54%   Pool_ComDecks=24.5% GrenadeMODs=37.7% Shield=37.7%
+Moderate   50  22.80%  41.98%  29.68%   5.54%   0.00%   35.21%   5.54%   Pool_ComDecks=24.5% GrenadeMODs=37.7% Shield=37.7%
+Extreme    10  13.83%  49.97%  33.92%   2.28%   0.00%   36.20%   2.28%   Pool_ComDecks=33.3% GrenadeMODs=33.3% Shield=33.3%
+Extreme    25  13.97%  38.09%  32.35%  15.59%   0.00%   47.94%  15.59%   Pool_ComDecks=33.3% GrenadeMODs=33.3% Shield=33.3%
+Extreme    40  13.97%  38.09%  32.35%  15.59%   0.00%   47.94%  15.59%   Pool_ComDecks=33.3% GrenadeMODs=33.3% Shield=33.3%
+Extreme    50  13.97%  38.09%  32.35%  15.59%   0.00%   47.94%  15.59%   Pool_ComDecks=33.3% GrenadeMODs=33.3% Shield=33.3%
+
+=== A_Pool_Gear (A_Pool_Gear)  AwesomeLevel 5 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+   type shares
+vanilla    10  27.41%  50.01%  22.09%   0.49%   0.00%   22.58%   0.49%   Pool_ComDecks=14.5% GrenadeMODs=42.8% Shield=42.8%
+vanilla    25  27.63%  44.20%  27.24%   0.94%   0.00%   28.17%   0.94%   Pool_ComDecks=14.5% GrenadeMODs=42.8% Shield=42.8%
+vanilla    40  27.63%  44.20%  27.24%   0.94%   0.00%   28.17%   0.94%   Pool_ComDecks=14.5% GrenadeMODs=42.8% Shield=42.8%
+vanilla    50  27.63%  44.20%  27.24%   0.94%   0.00%   28.17%   0.94%   Pool_ComDecks=14.5% GrenadeMODs=42.8% Shield=42.8%
+Moderate   10  16.41%  51.10%  30.59%   1.90%   0.00%   32.49%   1.90%   Pool_ComDecks=26.3% GrenadeMODs=36.9% Shield=36.9%
+Moderate   25  16.58%  42.99%  33.58%   6.85%   0.00%   40.43%   6.85%   Pool_ComDecks=26.3% GrenadeMODs=36.9% Shield=36.9%
+Moderate   40  16.58%  42.99%  33.58%   6.85%   0.00%   40.43%   6.85%   Pool_ComDecks=26.3% GrenadeMODs=36.9% Shield=36.9%
+Moderate   50  16.58%  42.99%  33.58%   6.85%   0.00%   40.43%   6.85%   Pool_ComDecks=26.3% GrenadeMODs=36.9% Shield=36.9%
+Extreme    10  10.48%  48.61%  37.09%   3.83%   0.00%   40.91%   3.83%   Pool_ComDecks=34.2% GrenadeMODs=32.9% Shield=32.9%
+Extreme    25  10.61%  37.39%  35.19%  16.82%   0.00%   52.01%  16.82%   Pool_ComDecks=34.2% GrenadeMODs=32.9% Shield=32.9%
+Extreme    40  10.61%  37.39%  35.19%  16.82%   0.00%   52.01%  16.82%   Pool_ComDecks=34.2% GrenadeMODs=32.9% Shield=32.9%
+Extreme    50  10.61%  37.39%  35.19%  16.82%   0.00%   52.01%  16.82%   Pool_ComDecks=34.2% GrenadeMODs=32.9% Shield=32.9%
+
+=== Shields (ItemGrade_Gear_Shield)  AwesomeLevel 0 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10  90.05%   9.77%   0.18%   0.00%   0.00%    0.18%   0.00%
+vanilla    25  90.57%   9.27%   0.16%   0.00%   0.00%    0.16%   0.00%
+vanilla    40  90.57%   9.27%   0.16%   0.00%   0.00%    0.16%   0.00%
+vanilla    50  90.57%   9.27%   0.16%   0.00%   0.00%    0.16%   0.00%
+Moderate   10  59.94%  33.05%   5.61%   1.41%   0.00%    7.02%   1.41%
+Moderate   25  60.42%  32.75%   5.51%   1.32%   0.00%    6.82%   1.32%
+Moderate   40  60.42%  32.75%   5.51%   1.32%   0.00%    6.82%   1.32%
+Moderate   50  60.42%  32.75%   5.51%   1.32%   0.00%    6.82%   1.32%
+Extreme    10  41.48%  41.54%  12.18%   4.79%   0.00%   16.97%   4.79%
+Extreme    25  41.91%  41.44%  12.10%   4.55%   0.00%   16.65%   4.55%
+Extreme    40  41.91%  41.44%  12.10%   4.55%   0.00%   16.65%   4.55%
+Extreme    50  41.91%  41.44%  12.10%   4.55%   0.00%   16.65%   4.55%
+
+=== Shields (ItemGrade_Gear_Shield)  AwesomeLevel 5 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10  64.09%  30.42%   4.48%   1.01%   0.00%    5.49%   1.01%
+vanilla    25  64.61%  30.08%   4.38%   0.94%   0.00%    5.32%   0.94%
+vanilla    40  64.61%  30.08%   4.38%   0.94%   0.00%    5.32%   0.94%
+vanilla    50  64.61%  30.08%   4.38%   0.94%   0.00%    5.32%   0.94%
+Moderate   10  44.51%  40.63%  10.86%   3.99%   0.00%   14.86%   3.99%
+Moderate   25  44.97%  40.49%  10.76%   3.78%   0.00%   14.54%   3.78%
+Moderate   40  44.97%  40.49%  10.76%   3.78%   0.00%   14.54%   3.78%
+Moderate   50  44.97%  40.49%  10.76%   3.78%   0.00%   14.54%   3.78%
+Extreme    10  31.85%  43.26%  16.60%   8.29%   0.00%   24.89%   8.29%
+Extreme    25  32.24%  43.28%  16.53%   7.94%   0.00%   24.48%   7.94%
+Extreme    40  32.24%  43.28%  16.53%   7.94%   0.00%   24.48%   7.94%
+Extreme    50  32.24%  43.28%  16.53%   7.94%   0.00%   24.48%   7.94%
+
+=== GrenadeMods (ItemGrade_Gear_GrenadeMODs)  AwesomeLevel 0 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10   0.00%  68.06%  31.94%   0.00%   0.00%   31.94%   0.00%
+vanilla    25   0.00%  56.33%  43.09%   0.57%   0.00%   43.67%   0.57%
+vanilla    40   0.00%  56.33%  43.09%   0.57%   0.00%   43.67%   0.57%
+vanilla    50   0.00%  56.33%  43.09%   0.57%   0.00%   43.67%   0.57%
+Moderate   10   0.00%  63.28%  36.72%   0.00%   0.00%   36.72%   0.00%
+Moderate   25   0.00%  49.53%  49.23%   1.24%   0.00%   50.47%   1.24%
+Moderate   40   0.00%  49.53%  49.23%   1.24%   0.00%   50.47%   1.24%
+Moderate   50   0.00%  49.53%  49.23%   1.24%   0.00%   50.47%   1.24%
+Extreme    10   0.00%  59.62%  40.38%   0.00%   0.00%   40.38%   0.00%
+Extreme    25   0.00%  45.24%  53.10%   1.66%   0.00%   54.76%   1.66%
+Extreme    40   0.00%  45.24%  53.10%   1.66%   0.00%   54.76%   1.66%
+Extreme    50   0.00%  45.24%  53.10%   1.66%   0.00%   54.76%   1.66%
+
+=== GrenadeMods (ItemGrade_Gear_GrenadeMODs)  AwesomeLevel 5 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10   0.00%  66.65%  33.35%   0.00%   0.00%   33.35%   0.00%
+vanilla    25   0.00%  54.16%  45.05%   0.79%   0.00%   45.84%   0.79%
+vanilla    40   0.00%  54.16%  45.05%   0.79%   0.00%   45.84%   0.79%
+vanilla    50   0.00%  54.16%  45.05%   0.79%   0.00%   45.84%   0.79%
+Moderate   10   0.00%  62.07%  37.93%   0.00%   0.00%   37.93%   0.00%
+Moderate   25   0.00%  48.03%  50.59%   1.38%   0.00%   51.97%   1.38%
+Moderate   40   0.00%  48.03%  50.59%   1.38%   0.00%   51.97%   1.38%
+Moderate   50   0.00%  48.03%  50.59%   1.38%   0.00%   51.97%   1.38%
+Extreme    10   0.00%  58.54%  41.46%   0.00%   0.00%   41.46%   0.00%
+Extreme    25   0.00%  44.10%  54.13%   1.77%   0.00%   55.90%   1.77%
+Extreme    40   0.00%  44.10%  54.13%   1.77%   0.00%   55.90%   1.77%
+Extreme    50   0.00%  44.10%  54.13%   1.77%   0.00%   55.90%   1.77%
+
+=== ClassMods (Pool_ComDecks)  AwesomeLevel 0 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10   0.00%  66.50%  33.50%   0.00%   0.00%   33.50%   0.00%
+vanilla    25   0.00%  66.50%  33.50%   0.00%   0.00%   33.50%   0.00%
+vanilla    40   0.00%  66.50%  33.50%   0.00%   0.00%   33.50%   0.00%
+vanilla    50   0.00%  66.50%  33.50%   0.00%   0.00%   33.50%   0.00%
+Moderate   10   0.00%  56.23%  43.05%   0.72%   0.00%   43.77%   0.72%
+Moderate   25   0.00%  44.57%  36.78%  18.65%   0.00%   55.43%  18.65%
+Moderate   40   0.00%  44.57%  36.78%  18.65%   0.00%   55.43%  18.65%
+Moderate   50   0.00%  44.57%  36.78%  18.65%   0.00%   55.43%  18.65%
+Extreme    10   0.00%  48.75%  49.19%   2.06%   0.00%   51.25%   2.06%
+Extreme    25   0.00%  27.59%  31.85%  40.56%   0.00%   72.41%  40.56%
+Extreme    40   0.00%  27.59%  31.85%  40.56%   0.00%   72.41%  40.56%
+Extreme    50   0.00%  27.59%  31.85%  40.56%   0.00%   72.41%  40.56%
+
+=== ClassMods (Pool_ComDecks)  AwesomeLevel 5 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10   0.00%  58.72%  40.85%   0.43%   0.00%   41.28%   0.43%
+vanilla    25   0.00%  56.48%  42.14%   1.38%   0.00%   43.52%   1.38%
+vanilla    40   0.00%  56.48%  42.14%   1.38%   0.00%   43.52%   1.38%
+vanilla    50   0.00%  56.48%  42.14%   1.38%   0.00%   43.52%   1.38%
+Moderate   10   0.00%  50.41%  47.95%   1.64%   0.00%   49.59%   1.64%
+Moderate   25   0.00%  39.43%  41.76%  18.82%   0.00%   60.57%  18.82%
+Moderate   40   0.00%  39.43%  41.76%  18.82%   0.00%   60.57%  18.82%
+Moderate   50   0.00%  39.43%  41.76%  18.82%   0.00%   60.57%  18.82%
+Extreme    10   0.00%  44.21%  52.58%   3.21%   0.00%   55.79%   3.21%
+Extreme    25   0.00%  25.27%  34.91%  39.82%   0.00%   74.73%  39.82%
+Extreme    40   0.00%  25.27%  34.91%  39.82%   0.00%   74.73%  39.82%
+Extreme    50   0.00%  25.27%  34.91%  39.82%   0.00%   74.73%  39.82%
+
+=== Artifacts (Pool_Items_Elemental_All)  AwesomeLevel 0 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10  (nothing spawnable)
+vanilla    25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+vanilla    40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+vanilla    50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   10  (nothing spawnable)
+Moderate   25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    10  (nothing spawnable)
+Extreme    25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+
+=== Artifacts (Pool_Items_Elemental_All)  AwesomeLevel 5 ===
+preset    lvl   White   Green    Blue  Purple  Orange   blue+  purple+
+vanilla    10  (nothing spawnable)
+vanilla    25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+vanilla    40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+vanilla    50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   10  (nothing spawnable)
+Moderate   25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Moderate   50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    10  (nothing spawnable)
+Extreme    25   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    40   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+Extreme    50   0.00%   0.00%   0.00%   0.00% 100.00%  100.00% 100.00%
+
+=== bl2_empty100 vs ignore_none (gear, vanilla + Generous) ===
+target       preset   AL lvl  sem            White   Green    Blue  Purple  Orange
+A_Pool_Gear  vanilla   0  10  ignore_none   40.02%  41.98%  18.00%   0.00%   0.00%
+A_Pool_Gear  vanilla   0  10  bl2_empty100  40.02%  36.64%  22.31%   1.03%   0.00%
+A_Pool_Gear  vanilla   0  25  ignore_none   40.25%  36.54%  22.95%   0.26%   0.00%
+A_Pool_Gear  vanilla   0  25  bl2_empty100  40.25%  30.32%  25.66%   3.77%   0.00%
+A_Pool_Gear  vanilla   0  40  ignore_none   40.25%  36.54%  22.95%   0.26%   0.00%
+A_Pool_Gear  vanilla   0  40  bl2_empty100  40.25%  30.32%  25.66%   3.77%   0.00%
+A_Pool_Gear  vanilla   0  50  ignore_none   40.25%  36.54%  22.95%   0.26%   0.00%
+A_Pool_Gear  vanilla   0  50  bl2_empty100  40.25%  30.32%  25.66%   3.77%   0.00%
+A_Pool_Gear  vanilla   5  10  ignore_none   27.41%  50.01%  22.09%   0.49%   0.00%
+A_Pool_Gear  vanilla   5  10  bl2_empty100  27.41%  44.18%  26.64%   1.77%   0.00%
+A_Pool_Gear  vanilla   5  25  ignore_none   27.63%  44.20%  27.24%   0.94%   0.00%
+A_Pool_Gear  vanilla   5  25  bl2_empty100  27.63%  37.55%  29.52%   5.31%   0.00%
+A_Pool_Gear  vanilla   5  40  ignore_none   27.63%  44.20%  27.24%   0.94%   0.00%
+A_Pool_Gear  vanilla   5  40  bl2_empty100  27.63%  37.55%  29.52%   5.31%   0.00%
+A_Pool_Gear  vanilla   5  50  ignore_none   27.63%  44.20%  27.24%   0.94%   0.00%
+A_Pool_Gear  vanilla   5  50  bl2_empty100  27.63%  37.55%  29.52%   5.31%   0.00%
+A_Pool_Gear  Extreme   0  10  ignore_none   13.83%  49.97%  33.92%   2.28%   0.00%
+A_Pool_Gear  Extreme   0  10  bl2_empty100  13.83%  39.88%  41.62%   4.67%   0.00%
+A_Pool_Gear  Extreme   0  25  ignore_none   13.97%  38.09%  32.35%  15.59%   0.00%
+A_Pool_Gear  Extreme   0  25  bl2_empty100  13.97%  32.40%  41.03%  12.59%   0.00%
+A_Pool_Gear  Extreme   0  40  ignore_none   13.97%  38.09%  32.35%  15.59%   0.00%
+A_Pool_Gear  Extreme   0  40  bl2_empty100  13.97%  32.40%  41.03%  12.59%   0.00%
+A_Pool_Gear  Extreme   0  50  ignore_none   13.97%  38.09%  32.35%  15.59%   0.00%
+A_Pool_Gear  Extreme   0  50  bl2_empty100  13.97%  32.40%  41.03%  12.59%   0.00%
+A_Pool_Gear  Extreme   5  10  ignore_none   10.48%  48.61%  37.09%   3.83%   0.00%
+A_Pool_Gear  Extreme   5  10  bl2_empty100  10.48%  39.80%  43.84%   5.89%   0.00%
+A_Pool_Gear  Extreme   5  25  ignore_none   10.61%  37.39%  35.19%  16.82%   0.00%
+A_Pool_Gear  Extreme   5  25  bl2_empty100  10.61%  32.35%  43.05%  14.00%   0.00%
+A_Pool_Gear  Extreme   5  40  ignore_none   10.61%  37.39%  35.19%  16.82%   0.00%
+A_Pool_Gear  Extreme   5  40  bl2_empty100  10.61%  32.35%  43.05%  14.00%   0.00%
+A_Pool_Gear  Extreme   5  50  ignore_none   10.61%  37.39%  35.19%  16.82%   0.00%
+A_Pool_Gear  Extreme   5  50  bl2_empty100  10.61%  32.35%  43.05%  14.00%   0.00%
+Shields      vanilla   0  10  ignore_none   90.05%   9.77%   0.18%   0.00%   0.00%
+Shields      vanilla   0  10  bl2_empty100  90.05%   9.77%   0.18%   0.00%   0.00%
+Shields      vanilla   0  25  ignore_none   90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   0  25  bl2_empty100  90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   0  40  ignore_none   90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   0  40  bl2_empty100  90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   0  50  ignore_none   90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   0  50  bl2_empty100  90.57%   9.27%   0.16%   0.00%   0.00%
+Shields      vanilla   5  10  ignore_none   64.09%  30.42%   4.48%   1.01%   0.00%
+Shields      vanilla   5  10  bl2_empty100  64.09%  30.42%   4.48%   1.01%   0.00%
+Shields      vanilla   5  25  ignore_none   64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      vanilla   5  25  bl2_empty100  64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      vanilla   5  40  ignore_none   64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      vanilla   5  40  bl2_empty100  64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      vanilla   5  50  ignore_none   64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      vanilla   5  50  bl2_empty100  64.61%  30.08%   4.38%   0.94%   0.00%
+Shields      Extreme   0  10  ignore_none   41.48%  41.54%  12.18%   4.79%   0.00%
+Shields      Extreme   0  10  bl2_empty100  41.48%  41.54%  12.18%   4.79%   0.00%
+Shields      Extreme   0  25  ignore_none   41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   0  25  bl2_empty100  41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   0  40  ignore_none   41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   0  40  bl2_empty100  41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   0  50  ignore_none   41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   0  50  bl2_empty100  41.91%  41.44%  12.10%   4.55%   0.00%
+Shields      Extreme   5  10  ignore_none   31.85%  43.26%  16.60%   8.29%   0.00%
+Shields      Extreme   5  10  bl2_empty100  31.85%  43.26%  16.60%   8.29%   0.00%
+Shields      Extreme   5  25  ignore_none   32.24%  43.28%  16.53%   7.94%   0.00%
+Shields      Extreme   5  25  bl2_empty100  32.24%  43.28%  16.53%   7.94%   0.00%
+Shields      Extreme   5  40  ignore_none   32.24%  43.28%  16.53%   7.94%   0.00%
+Shields      Extreme   5  40  bl2_empty100  32.24%  43.28%  16.53%   7.94%   0.00%
+Shields      Extreme   5  50  ignore_none   32.24%  43.28%  16.53%   7.94%   0.00%
+Shields      Extreme   5  50  bl2_empty100  32.24%  43.28%  16.53%   7.94%   0.00%
+GrenadeMods  vanilla   0  10  ignore_none    0.00%  68.06%  31.94%   0.00%   0.00%
+GrenadeMods  vanilla   0  10  bl2_empty100   0.00%  68.06%  31.94%   0.00%   0.00%
+GrenadeMods  vanilla   0  25  ignore_none    0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   0  25  bl2_empty100   0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   0  40  ignore_none    0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   0  40  bl2_empty100   0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   0  50  ignore_none    0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   0  50  bl2_empty100   0.00%  56.33%  43.09%   0.57%   0.00%
+GrenadeMods  vanilla   5  10  ignore_none    0.00%  66.65%  33.35%   0.00%   0.00%
+GrenadeMods  vanilla   5  10  bl2_empty100   0.00%  66.65%  33.35%   0.00%   0.00%
+GrenadeMods  vanilla   5  25  ignore_none    0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  vanilla   5  25  bl2_empty100   0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  vanilla   5  40  ignore_none    0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  vanilla   5  40  bl2_empty100   0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  vanilla   5  50  ignore_none    0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  vanilla   5  50  bl2_empty100   0.00%  54.16%  45.05%   0.79%   0.00%
+GrenadeMods  Extreme   0  10  ignore_none    0.00%  59.62%  40.38%   0.00%   0.00%
+GrenadeMods  Extreme   0  10  bl2_empty100   0.00%  59.62%  40.38%   0.00%   0.00%
+GrenadeMods  Extreme   0  25  ignore_none    0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   0  25  bl2_empty100   0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   0  40  ignore_none    0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   0  40  bl2_empty100   0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   0  50  ignore_none    0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   0  50  bl2_empty100   0.00%  45.24%  53.10%   1.66%   0.00%
+GrenadeMods  Extreme   5  10  ignore_none    0.00%  58.54%  41.46%   0.00%   0.00%
+GrenadeMods  Extreme   5  10  bl2_empty100   0.00%  58.54%  41.46%   0.00%   0.00%
+GrenadeMods  Extreme   5  25  ignore_none    0.00%  44.10%  54.13%   1.77%   0.00%
+GrenadeMods  Extreme   5  25  bl2_empty100   0.00%  44.10%  54.13%   1.77%   0.00%
+GrenadeMods  Extreme   5  40  ignore_none    0.00%  44.10%  54.13%   1.77%   0.00%
+GrenadeMods  Extreme   5  40  bl2_empty100   0.00%  44.10%  54.13%   1.77%   0.00%
+GrenadeMods  Extreme   5  50  ignore_none    0.00%  44.10%  54.13%   1.77%   0.00%
+GrenadeMods  Extreme   5  50  bl2_empty100   0.00%  44.10%  54.13%   1.77%   0.00%
+ClassMods    vanilla   0  10  ignore_none    0.00%  66.50%  33.50%   0.00%   0.00%
+ClassMods    vanilla   0  10  bl2_empty100   0.00%  18.46%  72.31%   9.23%   0.00%
+ClassMods    vanilla   0  25  ignore_none    0.00%  66.50%  33.50%   0.00%   0.00%
+ClassMods    vanilla   0  25  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    vanilla   0  40  ignore_none    0.00%  66.50%  33.50%   0.00%   0.00%
+ClassMods    vanilla   0  40  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    vanilla   0  50  ignore_none    0.00%  66.50%  33.50%   0.00%   0.00%
+ClassMods    vanilla   0  50  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    vanilla   5  10  ignore_none    0.00%  58.72%  40.85%   0.43%   0.00%
+ClassMods    vanilla   5  10  bl2_empty100   0.00%  18.46%  72.31%   9.23%   0.00%
+ClassMods    vanilla   5  25  ignore_none    0.00%  56.48%  42.14%   1.38%   0.00%
+ClassMods    vanilla   5  25  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    vanilla   5  40  ignore_none    0.00%  56.48%  42.14%   1.38%   0.00%
+ClassMods    vanilla   5  40  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    vanilla   5  50  ignore_none    0.00%  56.48%  42.14%   1.38%   0.00%
+ClassMods    vanilla   5  50  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   0  10  ignore_none    0.00%  48.75%  49.19%   2.06%   0.00%
+ClassMods    Extreme   0  10  bl2_empty100   0.00%  18.46%  72.31%   9.23%   0.00%
+ClassMods    Extreme   0  25  ignore_none    0.00%  27.59%  31.85%  40.56%   0.00%
+ClassMods    Extreme   0  25  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   0  40  ignore_none    0.00%  27.59%  31.85%  40.56%   0.00%
+ClassMods    Extreme   0  40  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   0  50  ignore_none    0.00%  27.59%  31.85%  40.56%   0.00%
+ClassMods    Extreme   0  50  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   5  10  ignore_none    0.00%  44.21%  52.58%   3.21%   0.00%
+ClassMods    Extreme   5  10  bl2_empty100   0.00%  18.46%  72.31%   9.23%   0.00%
+ClassMods    Extreme   5  25  ignore_none    0.00%  25.27%  34.91%  39.82%   0.00%
+ClassMods    Extreme   5  25  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   5  40  ignore_none    0.00%  25.27%  34.91%  39.82%   0.00%
+ClassMods    Extreme   5  40  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+ClassMods    Extreme   5  50  ignore_none    0.00%  25.27%  34.91%  39.82%   0.00%
+ClassMods    Extreme   5  50  bl2_empty100   0.00%  10.53%  57.89%  31.58%   0.00%
+Artifacts    vanilla   0  25  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   0  25  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   0  40  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   0  40  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   0  50  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   0  50  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  25  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  25  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  40  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  40  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  50  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    vanilla   5  50  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  25  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  25  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  40  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  40  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  50  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   0  50  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  25  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  25  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  40  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  40  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  50  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%
+Artifacts    Extreme   5  50  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%
+
+=== PartListCollection custom items (vanilla, AL0) ===
+KingWeeWee    10  ignore_none   95.36%   4.64%   0.00%   0.00%   0.00%   rarities 0:64.0%, 2:25.6%, 4:5.8%, 6:3.8%, 8:0.6%, 10:0.2%
+KingWeeWee    10  bl2_empty100   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    10  zero_fallback   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    25  ignore_none   95.36%   4.64%   0.00%   0.00%   0.00%   rarities 0:64.0%, 2:25.6%, 4:5.8%, 6:3.8%, 8:0.6%, 10:0.2%
+KingWeeWee    25  bl2_empty100   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    25  zero_fallback   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    40  ignore_none   95.36%   4.64%   0.00%   0.00%   0.00%   rarities 0:64.0%, 2:25.6%, 4:5.8%, 6:3.8%, 8:0.6%, 10:0.2%
+KingWeeWee    40  bl2_empty100   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    40  zero_fallback   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    50  ignore_none   95.36%   4.64%   0.00%   0.00%   0.00%   rarities 0:64.0%, 2:25.6%, 4:5.8%, 6:3.8%, 8:0.6%, 10:0.2%
+KingWeeWee    50  bl2_empty100   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+KingWeeWee    50  zero_fallback   0.00%  64.00%  31.36%   4.64%   0.00%   rarities 10:64.0%, 12:25.6%, 14:5.8%, 16:3.8%, 18:0.6%, 20:0.2%
+CrackedSash   10  ignore_none  100.00%   0.00%   0.00%   0.00%   0.00%   rarities 0:100.0%
+CrackedSash   10  bl2_empty100   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   10  zero_fallback   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   25  ignore_none  100.00%   0.00%   0.00%   0.00%   0.00%   rarities 0:100.0%
+CrackedSash   25  bl2_empty100   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   25  zero_fallback   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   40  ignore_none  100.00%   0.00%   0.00%   0.00%   0.00%   rarities 0:100.0%
+CrackedSash   40  bl2_empty100   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   40  zero_fallback   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   50  ignore_none  100.00%   0.00%   0.00%   0.00%   0.00%   rarities 0:100.0%
+CrackedSash   50  bl2_empty100   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+CrackedSash   50  zero_fallback   0.00% 100.00%   0.00%   0.00%   0.00%   rarities 6:100.0%
+ArtCorrosive  10  ignore_none  (nothing spawnable)
+ArtCorrosive  10  bl2_empty100 (nothing spawnable)
+ArtCorrosive  10  zero_fallback (nothing spawnable)
+ArtCorrosive  25  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%   rarities 52:100.0%
+ArtCorrosive  25  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 52:100.0%
+ArtCorrosive  25  zero_fallback   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 52:100.0%
+ArtCorrosive  40  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%   rarities 56:100.0%
+ArtCorrosive  40  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 56:100.0%
+ArtCorrosive  40  zero_fallback   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 56:100.0%
+ArtCorrosive  50  ignore_none    0.00%   0.00%   0.00%   0.00% 100.00%   rarities 60:100.0%
+ArtCorrosive  50  bl2_empty100   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 60:100.0%
+ArtCorrosive  50  zero_fallback   0.00%   0.00%   0.00%   0.00% 100.00%   rarities 60:100.0%
+ShieldCorros  10  ignore_none   93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  10  bl2_empty100  93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  10  zero_fallback  48.17%  48.95%   2.72%   0.17%   0.00%   rarities 0:17.1%, 2:10.2%, 4:20.8%, 6:29.0%, 8:14.4%, 10:5.5%, 12:2.1%, 14:0.6%, 16:0.1%
+ShieldCorros  25  ignore_none   93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  25  bl2_empty100  93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  25  zero_fallback  58.68%  39.10%   2.10%   0.13%   0.00%   rarities 0:25.1%, 2:15.0%, 4:18.6%, 6:23.4%, 8:11.4%, 10:4.3%, 12:1.7%, 14:0.4%, 16:0.1%
+ShieldCorros  40  ignore_none   93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  40  bl2_empty100  93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  40  zero_fallback  58.68%  39.10%   2.10%   0.13%   0.00%   rarities 0:25.1%, 2:15.0%, 4:18.6%, 6:23.4%, 8:11.4%, 10:4.3%, 12:1.7%, 14:0.4%, 16:0.1%
+ShieldCorros  50  ignore_none   93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  50  bl2_empty100  93.20%   6.74%   0.06%   0.00%   0.00%   rarities 0:51.3%, 2:30.7%, 4:11.2%, 6:5.0%, 8:1.4%, 10:0.4%, 12:0.1%
+ShieldCorros  50  zero_fallback  58.68%  39.10%   2.10%   0.13%   0.00%   rarities 0:25.1%, 2:15.0%, 4:18.6%, 6:23.4%, 8:11.4%, 10:4.3%, 12:1.7%, 14:0.4%, 16:0.1%
+
+=== weapons gd_itempools.WeaponPools.Weapons_All, vanilla (weapon model, name parts NOT included) ===
+AL lvl  sem            White   Green    Blue  Purple  Orange   Pearl
+ 0  10  ignore_none   83.41%  16.48%   0.11%   0.00%   0.00%   0.00%
+ 0  10  bl2_empty100  82.80%  17.08%   0.12%   0.00%   0.00%   0.00%
+ 0  25  ignore_none   75.18%  24.55%   0.27%   0.00%   0.00%   0.00%
+ 0  25  bl2_empty100  74.86%  24.87%   0.27%   0.00%   0.00%   0.00%
+ 0  50  ignore_none   76.87%  22.89%   0.25%   0.00%   0.00%   0.00%
+ 0  50  bl2_empty100  76.55%  23.20%   0.25%   0.00%   0.00%   0.00%
+ 5  10  ignore_none   55.57%  38.67%   5.25%   0.50%   0.00%   0.00%
+ 5  10  bl2_empty100  54.97%  39.22%   5.31%   0.50%   0.00%   0.00%
+ 5  25  ignore_none   45.55%  44.47%   8.71%   1.23%   0.04%   0.00%
+ 5  25  bl2_empty100  45.26%  44.72%   8.75%   1.23%   0.04%   0.00%
+ 5  50  ignore_none   47.17%  43.41%   8.25%   1.15%   0.03%   0.00%
+ 5  50  bl2_empty100  46.87%  43.66%   8.28%   1.16%   0.03%   0.00%
+
+--- slots with no positive weight (modelled as rarity-0 'no part'):
+   CustomItem_Gear_Shield_Corrosive.Material: 30 cases, e.g. ['Anshin gs10: valid part rarities [0, 4, 6]', 'Anshin gs25: valid part rarities [0, 4, 6]', 'Anshin gs40: valid part rarities [0, 4, 6]']
+   CustomItem_Shield_CrackedSash.Body: 4 cases, e.g. ['Anshin gs10: valid part rarities [6]', 'Anshin gs25: valid part rarities [6]', 'Anshin gs40: valid part rarities [6]']
+   CustomItem_Shield_CrackedSash.LeftSide: 4 cases, e.g. ['Anshin gs10: valid part rarities [0]', 'Anshin gs25: valid part rarities [0]', 'Anshin gs40: valid part rarities [0]']
+   CustomItem_Shield_CrackedSash.Material: 4 cases, e.g. ['Anshin gs10: valid part rarities [0]', 'Anshin gs25: valid part rarities [0]', 'Anshin gs40: valid part rarities [0]']
+   CustomItem_Shield_CrackedSash.RightSide: 4 cases, e.g. ['Anshin gs10: valid part rarities [0]', 'Anshin gs25: valid part rarities [0]', 'Anshin gs40: valid part rarities [0]']
+   CustomItem_Shield_KingWeeWee.Body: 4 cases, e.g. ['Pangolin gs10: valid part rarities [2]', 'Pangolin gs25: valid part rarities [2]', 'Pangolin gs40: valid part rarities [2]']
+   CustomItem_Shield_KingWeeWee.Material: 4 cases, e.g. ['Pangolin gs10: valid part rarities [8]', 'Pangolin gs25: valid part rarities [8]', 'Pangolin gs40: valid part rarities [8]']
+   ItemGrade_Gear_GrenadeMODs.LeftSide: 40 cases, e.g. ['Anshin gs10: valid part rarities [0]', 'Anshin gs25: valid part rarities [0]', 'Anshin gs40: valid part rarities [0]']
+   ItemGrade_Gear_GrenadeMODs.RightSide: 40 cases, e.g. ['Anshin gs10: valid part rarities [0]', 'Anshin gs25: valid part rarities [0]', 'Anshin gs40: valid part rarities [0]']
+   ItemGrade_Gear_Shield.Material: 2 cases, e.g. ['Dahl gs10: valid part rarities [0, 2, 4, 6, 8]', 'SandSMunitions gs10: valid part rarities [0, 2, 4, 6, 8]']
+--- issues:
+--- unresolved attributes (treated as 0):
+    none

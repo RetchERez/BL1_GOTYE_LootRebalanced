@@ -1,0 +1,38 @@
+Loot Rebalanced 3.0 - Monte Carlo verification (500 runs per preset, seed 30)
+
+[1] Independent part-by-part sampler vs analytic model (guns, Weapons_All)
+preset    lvl AL |         sampled W/G/B/P/O %          |          model W/G/B/P/O %           | max diff
+Vanilla    10  0 |  83.39  16.46   0.14   0.00   0.00 |  83.41  16.48   0.11   0.00   0.00 | 0.03
+Vanilla    25  0 |  75.62  24.01   0.37   0.00   0.00 |  75.18  24.55   0.27   0.00   0.00 | 0.54
+Vanilla    50  0 |  76.69  23.14   0.18   0.00   0.00 |  76.87  22.89   0.25   0.00   0.00 | 0.25
+Vanilla    25  5 |  45.65  44.48   8.63   1.19   0.05 |  45.55  44.47   8.71   1.23   0.04 | 0.10
+Vanilla    40  0 |  80.98  18.80   0.22   0.00   0.00 |  80.35  19.45   0.20   0.00   0.00 | 0.65
+Moderate   10  0 |  45.27  44.89   8.74   1.10   0.00 |  44.68  45.41   8.83   1.08   0.00 | 0.59
+Moderate   25  0 |  31.85  50.24  14.32   2.70   0.89 |  32.26  49.81  14.49   2.61   0.83 | 0.43
+Moderate   50  0 |  33.62  49.23  13.98   2.54   0.64 |  33.51  49.39  14.03   2.50   0.57 | 0.16
+Moderate   25  5 |  21.50  48.00  22.48   7.28   0.75 |  21.50  48.03  22.66   7.00   0.80 | 0.28
+Moderate   40  5 |  23.30  48.60  21.06   6.40   0.65 |  23.52  47.74  21.56   6.55   0.63 | 0.86
+Extreme    10  0 |  26.62  49.59  18.98   4.81   0.00 |  26.39  49.55  19.34   4.72   0.00 | 0.35
+Extreme    25  0 |  15.82  44.73  27.52  10.22   1.70 |  15.57  45.68  26.95   9.94   1.86 | 0.95
+Extreme    50  0 |  16.09  46.26  26.46   9.99   1.21 |  16.19  46.05  26.72   9.77   1.27 | 0.27
+Extreme    25  5 |  10.54  40.66  31.30  15.66   1.84 |  11.06  40.51  31.01  15.62   1.80 | 0.53
+Extreme    40 10 |   8.96  36.16  33.15  20.41   1.33 |   9.14  36.32  32.51  20.63   1.40 | 0.64
+largest difference: 0.95 percentage points (20,000 samples per row; statistical noise is about +/-0.6 points at worst)
+
+[2] Vanilla: 500 simulated runs
+  S1 200 enemy guns (lvl 25-50): white avg 154 | blue+ avg 0.5 | purple+ avg 0.0 | orange avg 0.00 (10th-90th pct 0-0; runs with no orange 100%)
+  S2 Crawmerax kills to first Pearl: median 50 | 90th pct 159 | per-gun Pearl chance 0.17%
+  S3 Lance chests to first Pearl: median 358 | 90th pct 1353
+  S4 20 boss/badass guns (lvl 40, AwesomeLevel +0): purple+ avg 0.0 | orange avg 0.00
+
+[2] Moderate: 500 simulated runs
+  S1 200 enemy guns (lvl 25-50): white avg 67 | blue+ avg 34.6 | purple+ avg 6.4 | orange avg 1.39 (10th-90th pct 0-3; runs with no orange 26%)
+  S2 Crawmerax kills to first Pearl: median 7 | 90th pct 24 | per-gun Pearl chance 1.32%
+  S3 Lance chests to first Pearl: median 44 | 90th pct 155
+  S4 20 boss/badass guns (lvl 40, AwesomeLevel +5): purple+ avg 1.4 | orange avg 0.14
+
+[2] Extreme: 500 simulated runs
+  S1 200 enemy guns (lvl 25-50): white avg 32 | blue+ avg 76.0 | purple+ avg 22.3 | orange avg 3.04 (10th-90th pct 1-5; runs with no orange 6%)
+  S2 Crawmerax kills to first Pearl: median 3 | 90th pct 10 | per-gun Pearl chance 3.23%
+  S3 Lance chests to first Pearl: median 21 | 90th pct 67
+  S4 20 boss/badass guns (lvl 40, AwesomeLevel +10): purple+ avg 4.4 | orange avg 0.29

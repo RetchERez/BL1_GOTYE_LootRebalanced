@@ -46,6 +46,7 @@ PRESETS = {
     "vanilla": {},
     "Moderate": {3: 8, 4: 6, 5: 6, 6: 150},
     "Extreme": {3: 15, 4: 12, 5: 15, 6: 500},
+    "Light": {3: 4, 4: 3, 5: 3, 6: 40},
 }
 GEAR_POOL = "gd_itempools.GeneralItemPools.A_Pool_Gear"
 TARGETS = [  # (label, kind, ref)
@@ -66,6 +67,9 @@ GEAR_BANDS = ["White", "Green", "Blue", "Purple", "Orange"]
 
 def offsets(p: dict) -> dict:
     return {NAMES[k]: float(v) for k, v in p.items() if v}
+
+
+POOL_VANILLA = True  # matches the mod (3.0 correction): offsets never touch pool entries
 
 
 class GEnv(m.Env):
@@ -329,7 +333,9 @@ class GearModel:
             d = {n: v for n, _, _, v in it}
             if d.get("UseRarityRange"):
                 self.issues.add(f"{ref}: pool entry uses rarity range (ignored)")
-            wt = m.eval_aid(w, m.sd(d.get("Probability")), pp, env)
+            # the mod retargets part lists only; pool entries keep the shared vanilla weights
+            penv = GEnv(env.gs, env.al, {}, env.party) if POOL_VANILLA else env
+            wt = m.eval_aid(w, m.sd(d.get("Probability")), pp, penv)
             sub = d.get("ItmPoolDefinition")
             name = (sub if sub not in (None, "None") else d.get("InvBalanceDefinition")).split(".")[-1]
             if wt <= 0:

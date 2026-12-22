@@ -1,4 +1,4 @@
-Loot Rebalanced 3.1
+Loot Rebalanced 3.2
 for Borderlands Game of the Year Enhanced (PC)
 by RetchERezzed
 
@@ -11,8 +11,10 @@ actually drop, bosses and badasses drop better gear, red chests hold more items,
 drop guns and gear more often. The early game still feels like the early game: rare parts
 unlock at the same item levels as vanilla (9, 18 and 22).
 
-Two strengths, switchable at any time from the mod options:
+Three strengths, switchable at any time from the mod options:
 
+  Light      vanilla with less grind; blues turn up regularly, purples are rare and
+             oranges very rare
   Moderate   the intended experience; a clear upgrade that still feels like Borderlands,
              with purples an occasional find and oranges rare but real
   Extreme    for loot-focused runs; purples are a regular find, oranges uncommon
@@ -24,23 +26,24 @@ WHAT CHANGES
     legendary parts can now roll on normal enemies, where vanilla gives them zero weight
   - Unique, mission reward and Pearlescent guns and custom shields roll better material and
     accessory parts too, so the named guns you hunt for come in better versions
-  - Pearlescent weapons; their share in the Knoxx DLC pools is raised x8 (Moderate) or
-    x20 (Extreme)
-  - Eridian weapons; x2 (Moderate) or x3.5 (Extreme) in the pools that hold them, plus the
-    Eridian superweapon chest layout
-  - Bosses, named enemies and badasses spawn with a higher AwesomeLevel (+5 Moderate, +10
-    Extreme); that is the game's own "better loot from this source" value, and it roughly
-    doubles their purple rate compared with normal enemies
-  - Creature drops; skags, spiderants, scythids and other creatures are 1.5 times (Moderate)
-    or 2 times (Extreme) as likely to roll their loot pool (mostly cash, plus guns and gear)
+  - Pearlescent weapons; their share in the Knoxx DLC pools is raised x4 (Light), x8
+    (Moderate) or x20 (Extreme)
+  - Eridian weapons; x1.5 (Light), x2 (Moderate) or x3.5 (Extreme) in the pools that hold
+    them, plus the Eridian superweapon chest layout
+  - Bosses, named enemies and badasses get a higher AwesomeLevel (+3 Light, +5 Moderate, +10
+    Extreme) when they die; that is the game's own "better loot from this source" value, and
+    it makes their guns two to three times as likely to be purple as a normal enemy's
+  - Creature drops; skags, spiderants, scythids and other creatures are 1.25 times (Light),
+    1.5 times (Moderate) or 2 times (Extreme) as likely to roll their loot pool (mostly
+    cash, plus guns and gear)
   - Red chests and metal weapon crates; the "2 guns plus ammo" layout is picked less often,
-    so the 4 pistol, 4 gear and superweapon layouts come up more, and 1 (Moderate) or 2
-    (Extreme) of its ammo slots hold a shield, grenade mod or class mod instead
+    so the 4 pistol, 4 gear and superweapon layouts come up more, and 1 (Light, Moderate) or
+    2 (Extreme) of its ammo slots hold a shield, grenade mod or class mod instead
 
 
 OPTIONS (MODS menu, Loot Rebalanced)
 
-  Loot Strength              Moderate (default) or Extreme, as above
+  Loot Strength              Light, Moderate (default) or Extreme, as above
 
   Find Rare Items Fix        On by default; the Find Rare Items bonus on Lilith's Catalyst
                              and Mordecai's Scavenger class mods does nothing in vanilla,
@@ -91,6 +94,7 @@ Guns from normal enemies, item level 25 to 50, colour shares:
 
                  White    Green    Blue     Purple   Orange
   Vanilla         77%      23%     0.3%     0%       0%
+  Light           50%      43%     6%       0.6%     0.2 to 0.3%
   Moderate        33%      49%     14%      2.5%     0.6 to 0.8%
   Extreme         16%      46%     27%      10%      1.3 to 1.9%
 
@@ -98,6 +102,7 @@ Per 200 guns from normal enemies (item level 25 to 50, 500 simulated runs):
 
                  Whites   Blue or better   Purple or better   Oranges
   Vanilla         154          0.5                0              0
+  Light           100         14                  1.6            0.5
   Moderate         67         35                  6.4            1.4
   Extreme          32         76                 22              3.0
 
@@ -106,6 +111,7 @@ Pearls (500 simulated runs each):
                  Crawmerax kills to first Pearl   Lance chests to first Pearl
                  typical     unlucky (1 in 10)    typical     unlucky (1 in 10)
   Vanilla          50            159                358          1353
+  Light            13             43                103           315
   Moderate          7             24                 44           155
   Extreme           3             10                 21            67
 
@@ -113,11 +119,12 @@ Gear from normal enemies, item level 25 to 50 (shields, grenade mods, class mods
 
                  Blue or better   Purple
   Vanilla            23%           0.3%
+  Light              27%           1.3%
   Moderate           32%           3.2%
   Extreme            40%           7.3%
 
-Bosses, named enemies and badasses drop better than the tables above: on both strengths their
-guns are roughly twice as likely to be purple as a normal enemy's.
+Bosses, named enemies and badasses drop better than the tables above: on every strength their
+guns are two to three times as likely to be purple as a normal enemy's.
 
 
 REQUIREMENTS
@@ -136,7 +143,8 @@ INSTALL
    into your existing sdk_mods folder; do not rename or unzip LootRebalanced.sdkmod
      ...\steamapps\common\BorderlandsGOTYEnhanced\sdk_mods\LootRebalanced.sdkmod
 3. Start the game, open MODS, select Loot Rebalanced and choose Enable
-4. Pick Moderate or Extreme in its options; the change applies to all loot rolled from then on
+4. Pick Light, Moderate or Extreme in its options; the change applies to all loot rolled
+   from then on
 5. Optional: see OPTIONS above for Find Rare Items Fix and Loot Matches Your Level
 
 Co-op: loot is rolled by the host, so the host needs the mod. Clients do not.
@@ -195,6 +203,8 @@ COMPATIBILITY
 
 CHANGELOG
 
+3.2  New Light strength for players who want vanilla with less grind; purples rare, oranges
+     very rare, Pearls x4; Moderate stays the default and is unchanged
 3.1  Crash fix; with a Find Rare Items class mod equipped, or when a boss or badass
      spawned, the game could crash as enemies spawned; enemies are now only changed when
      they die, players are never changed, and the mod no longer does any background work

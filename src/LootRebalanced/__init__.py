@@ -71,6 +71,11 @@ KEEP_ALIVE = 0x4000  # Willow1 object flag (mods_base ObjectFlags.KEEP_ALIVE)
 #              weights for that enemy's drops only.
 # --------------------------------------------------------------------------------------------------
 PRESETS: dict[str, dict[str, float]] = {
+    "Light": {
+        "off3": 4.0, "off4": 3.0, "off5": 3.0, "off6": 40.0,
+        "creature": 1.25, "chest_2gun": 0.8, "chest_gear": 1, "pearl": 4.0,
+        "eridian": 1.5, "boss_al": 3,
+    },
     "Moderate": {
         "off3": 8.0, "off4": 6.0, "off5": 6.0, "off6": 150.0,
         "creature": 1.5, "chest_2gun": 0.6, "chest_gear": 1, "pearl": 8.0,
@@ -135,17 +140,19 @@ def _reapply_strength(_opt: Any, value: str) -> None:
 opt_strength = SpinnerOption(
     "Strength",  # identifier (keeps saved settings); shown as "Loot Strength"
     "Moderate",
-    ["Moderate", "Extreme"],
+    ["Light", "Moderate", "Extreme"],
     wrap_enabled=True,
     display_name="Loot Strength",
     description_title="Loot Strength",
     description=(
+        "Light: vanilla with less grind. Blues turn up regularly, purples are rare, oranges "
+        "very rare, and a Pearl usually takes about 13 Crawmerax kills instead of 50.\n\n"
         "Moderate (recommended): a clear upgrade that still feels like Borderlands. Blues are "
         "common, purples an occasional find, oranges rare but real, and a Pearl usually "
         "takes about 7 Crawmerax kills instead of 50.\n\n"
         "Extreme: for loot-focused runs. Purples are a regular find, oranges uncommon, and a "
         "Pearl usually takes about 3 Crawmerax kills.\n\n"
-        "Both keep the early game intact. Changes apply to loot rolled from now on."
+        "All three keep the early game intact. Changes apply to loot rolled from now on."
     ),
     on_change_while_enabled=_reapply_strength,
 )
@@ -173,10 +180,10 @@ opt_fri = BoolOption(
     "Off",
     description_title="Find Rare Items Fix",
     description=(
-        "Class mods with a Find Rare Items bonus (for example Catalyst and Scavenger) raise "
-        "only your own loot value, which the game does not use when it rolls drops. With this "
-        "on, the bonus is added to an enemy right before it drops loot and to a container when "
-        "you open it.\n\nOff: vanilla behaviour."
+        "The Find Rare Items bonus on Lilith's Catalyst and Mordecai's Scavenger class mods "
+        "does nothing in vanilla, because players have no loot level for it to raise. With "
+        "this on, the bonus is added to an enemy right before it drops loot and to a container "
+        "when you open it.\n\nOff: vanilla behaviour."
     ),
 )
 

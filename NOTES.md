@@ -152,3 +152,18 @@ Targets:
   on_disable also releases copies. SDK never runs anything at exit (no atexit, no on_disable).
 - 2026-11-27 research pass: see research/REFERENCE.md (console/cheats, SDK API + pitfalls, vanilla forced-rarity pools, complaints, mod overlaps); readme now has a vanilla guaranteed-drops note and Unofficial Patch/QoLSlop/MOW531 FRI compatibility lines
 - 2026-11-27 IN GAME: lrtest_fri 3 -> grunts died at loot level 3 (0+3), TreasureChest 3, Crate_Military 5; real equipped read 0 on Roland (no error); quit to desktop clean (Exit: Exiting / Log file closed, no dump), last_exit.txt: restored 824 values, copies released. Exit crash fixed
+
+## 3.2 (2026-12-21): Light strength
+- Asked for by a Nexus user (3 "legendaries" in a Dahl Badlands shop; asked about halving off3..)
+- Light = off 4/3/3/40, creature 1.25, chest_2gun 0.8, chest_gear 1, pearl 4, eridian 1.5,
+  boss_al 3; Moderate default and unchanged; menu order Light, Moderate, Extreme
+- Model (normal enemies, lvl 25-50): W 49-50 G 43-44 B 6.1-6.5 P 0.6 O 0.2-0.3; Monte Carlo
+  (model/montecarlo_results_light.txt, MC_ONLY=Light, seed 30): per 200 guns whites 100, blue+
+  14, purple+ 1.6, orange 0.47; Crawmerax 13/43, Lance 103/315; boss lvl40 AL+3 purple 1.95%
+- Gear (gear_model.py, POOL_VANILLA=True = the 3.0 corrected method): Light 27% blue+, 1.3% purple
+- Halving offsets is not linear: oranges ~halve (one legendary part), purples drop far more
+  (several rare parts at once); other preset keys are separate
+- model/tools/ now holds the UE3 parser (upk.py, props.py, lzo.py), rebuilt from the session
+  transcript; it used to live only in a temp folder. Watch for the ByteProperty enum block: it
+  must appear once (a doubled copy makes every object with a ByteProperty fail to parse)
+- Game reinstalled 2026-12-21 (build 9171464); SDK + mod need reinstalling for in-game tests

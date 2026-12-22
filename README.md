@@ -7,12 +7,12 @@ show up on guns and gear, Pearls and Eridian weapons drop, bosses and badasses d
 loot, red chests hold more items and creatures drop loot more often. The early game still plays
 like vanilla: rare parts unlock at the same item levels (9, 18 and 22).
 
-Two strengths, switchable at any time: **Moderate** (default) and **Extreme**.
+Three strengths, switchable at any time: **Light**, **Moderate** (default) and **Extreme**.
 
 ## Download and install
 
 1. Install the [PythonSDK for Borderlands 1 Enhanced](https://bl-sdk.github.io/willow1-mod-db/) (2.3 or newer)
-2. Download `LootRebalanced-3.1.zip` from [Releases](../../releases)
+2. Download `LootRebalanced-3.2.zip` from [Releases](../../releases)
 3. Copy its `sdk_mods` folder into your game folder and choose merge
 4. Start the game, open MODS, select Loot Rebalanced and choose Enable
 
@@ -37,8 +37,8 @@ Full details, numbers and options are in [readme.txt](readme.txt).
 | `research/REFERENCE.md` | BL1E modding notes: console, SDK pitfalls, vanilla forced-rarity drops |
 | `NOTES.md` | design and verification notes |
 
-The model reads the game's own packages with a small UE3 package parser that is not part of
-this repository.
+The model reads the game's own packages with the small UE3 package parser in `model/tools/`
+(you need the game installed).
 
 ## License
 

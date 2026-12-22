@@ -312,10 +312,10 @@ def run(copy_semantics):
     # pyproject parses and carries what the mod menu shows
     import tomllib
     meta = tomllib.loads((SRC.parent / "pyproject.toml").read_text(encoding="utf-8"))
-    assert meta["project"]["version"] == "3.1" and meta["tool"]["sdkmod"]["version"] == "3.1"
+    assert meta["project"]["version"] == "3.2" and meta["tool"]["sdkmod"]["version"] == "3.2"
     assert meta["tool"]["sdkmod"]["supported_games"] == ["BL1E"]
     assert meta["tool"]["sdkmod"]["coop_support"] == "HostOnly"
-    assert "Moderate or Extreme" in meta["project"]["description"]
+    assert "Light, Moderate or Extreme" in meta["project"]["description"]
     assert sorted(ENABLED_CMDS) == ["cmd_selftest", "cmd_stats", "cmd_status"]
     assert mod.opt_level.value is False, "Loot Matches Your Level ships off by default"
     assert mod.opt_fri.value is True, "Find Rare Items Fix ships on by default"
@@ -346,7 +346,10 @@ def run(copy_semantics):
     for _ in range(5):
         mod.apply_all("again")
     check(mod, w, mod.PRESETS["Moderate"])
-    for name in ("Extreme",):
+    assert list(mod.PRESETS) == ["Light", "Moderate", "Extreme"], "menu order"
+    for k in ("off3", "off4", "off5", "off6", "creature", "pearl", "eridian", "boss_al"):
+        assert mod.PRESETS["Light"][k] < mod.PRESETS["Moderate"][k] < mod.PRESETS["Extreme"][k], k
+    for name in ("Light", "Extreme"):
         mod.opt_strength.value = name
         mod.apply_all("x")
         check(mod, w, mod.PRESETS[name])

@@ -33,7 +33,12 @@ PRESETS = {
     "Vanilla": {"off": {}, "pearl": 1.0, "boss_al": 0},
     "Moderate": {"off": {3: 8, 4: 6, 5: 6, 6: 150}, "pearl": 8.0, "boss_al": 5},
     "Extreme": {"off": {3: 15, 4: 12, 5: 15, 6: 500}, "pearl": 20.0, "boss_al": 10},
+    "Light": {"off": {3: 4, 4: 3, 5: 3, 6: 40}, "pearl": 4.0, "boss_al": 3},
 }
+# MC_ONLY=Light,Vanilla runs just those presets into montecarlo_results_<names>.txt, so adding a
+# preset never shifts the random stream (and the published numbers) of the others
+ONLY = [x for x in os.environ.get("MC_ONLY", "Vanilla,Moderate,Extreme").split(",") if x]
+PRESETS = {k: PRESETS[k] for k in ONLY}
 POOL = "gd_itempools.WeaponPools.Weapons_All"
 W = m.World()
 CTX = W.pk["gd_itempools"]
@@ -149,7 +154,7 @@ def main():
     rng = random.Random(SEED)
     lines = []
     out = lines.append
-    out(f"Loot Rebalanced 3.0 - Monte Carlo verification ({TRIALS} runs per preset, seed {SEED})")
+    out(f"Loot Rebalanced - Monte Carlo verification ({TRIALS} runs per preset, seed {SEED})")
 
     # ---- 1. cross-check sampler vs analytic model -----------------------------------------
     out("\n[1] Independent part-by-part sampler vs analytic model (guns, Weapons_All)")
@@ -226,7 +231,9 @@ def main():
 
     text = "\n".join(lines)
     print(text)
-    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "montecarlo_results.txt"),
+    name = "montecarlo_results.txt" if ONLY == ["Vanilla", "Moderate", "Extreme"] \
+        else "montecarlo_results_" + "_".join(ONLY).lower() + ".txt"
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), name),
               "w", encoding="utf-8") as fh:
         fh.write(text + "\n")
 

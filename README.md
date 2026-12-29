@@ -12,7 +12,7 @@ Three strengths, switchable at any time: **Light**, **Moderate** (default) and *
 ## Download and install
 
 1. Install the [PythonSDK for Borderlands 1 Enhanced](https://bl-sdk.github.io/willow1-mod-db/) (2.3 or newer)
-2. Download `LootRebalanced-3.2.zip` from [Releases](../../releases)
+2. Download `LootRebalanced-3.2a.zip` from [Releases](../../releases)
 3. Copy its `sdk_mods` folder into your game folder and choose merge
 4. Start the game, open MODS, select Loot Rebalanced and choose Enable
 
@@ -42,4 +42,4 @@ The model reads the game's own packages with the small UE3 package parser in `mo
 
 ## License
 
-GPL-3.0, see [LICENSE](LICENSE).
+GPL-3.0, see [LICENSE](LICENSE). Unofficial fan mod, see the [legal notice](LEGAL.md).

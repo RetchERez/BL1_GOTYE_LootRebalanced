@@ -1,4 +1,4 @@
-Loot Rebalanced 3.2
+Loot Rebalanced 3.2a
 for Borderlands Game of the Year Enhanced (PC)
 by RetchERezzed
 
@@ -201,8 +201,24 @@ COMPATIBILITY
   - Find Rare Items Fix by MOW531 does the same job as this mod's option; use one or the other
 
 
+LICENSE AND SOURCE CODE
+
+Loot Rebalanced, Copyright (C) 2026 RetchERezzed
+
+This program is free software: you can redistribute it and/or modify it under the terms of
+the GNU General Public License, version 3, as published by the Free Software Foundation.
+It comes WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. The full license is in LICENSE.txt and at
+https://www.gnu.org/licenses/gpl-3.0.html
+
+Source code: https://github.com/RetchERez/BL1_GOTYE_LootRebalanced
+
+This is an unofficial fan mod. It is not affiliated with or endorsed by Gearbox or 2K.
+
+
 CHANGELOG
 
+3.2a License text and source code link added to the download; the mod itself is the same as 3.2
 3.2  New Light strength for players who want vanilla with less grind; purples rare, oranges
      very rare, Pearls x4; Moderate stays the default and is unchanged
 3.1  Crash fix; with a Find Rare Items class mod equipped, or when a boss or badass

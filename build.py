@@ -26,6 +26,7 @@ release = DIST / f"LootRebalanced-{version}.zip"
 with zipfile.ZipFile(release, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(sdkmod, "sdk_mods/LootRebalanced.sdkmod")
     z.write(ROOT / "readme.txt", "readme.txt")
+    z.write(ROOT / "LICENSE", "LICENSE.txt")
 print("built", release, release.stat().st_size, "bytes")
 
 if "--install" in sys.argv:

@@ -9,6 +9,10 @@ like vanilla: rare parts unlock at the same item levels (9, 18 and 22).
 
 Three strengths, switchable at any time: **Light**, **Moderate** (default) and **Extreme**.
 
+<p align="center">
+<img src="images/screenshot-1.jpg" alt="Loot Rebalanced" width="70%">
+</p>
+
 ## Download and install
 
 1. Install the [PythonSDK for Borderlands 1 Enhanced](https://bl-sdk.github.io/willow1-mod-db/) (2.3 or newer)
